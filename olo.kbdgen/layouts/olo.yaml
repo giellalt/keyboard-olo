@@ -26,6 +26,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-olo?platform=mobile
     spellerPath: olo.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-olo
+    proofingTag: olo
   primary:
     layers:
       default: |
@@ -50,6 +53,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-olo?platform=mobile
     spellerPath: olo.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-olo
+    proofingTag: olo
   primary:
     layers:
       default: |
